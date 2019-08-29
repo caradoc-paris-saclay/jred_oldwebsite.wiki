@@ -183,6 +183,13 @@ If you want to change the repository folder name, you can use:
 git clone git@github.com:atacs-centralesupelec/jred.git folder_name
 ```
 
+To make locally set your username and e-mail adress with respect to the git repo, use the following line in the repo folder:
+
+```
+git config user.name "Your Name Here"
+git config user.email your@email.com
+```
+
 <a name="windows"></a>
 ### Windows
 
